@@ -1,5 +1,5 @@
 USE ANYTHING HERE AT YOUR OWN PERIL!
-THings may not work correctly or at all. There may be security issues, unintended effects or consequences. 
+Things may not work correctly or at all. There may be security issues, unintended effects or consequences. 
 
 I really only know enough to really fu....screw things up. As they say: To err is human, to really screw things up, you need a computer. And I have several. You do the math.
 
